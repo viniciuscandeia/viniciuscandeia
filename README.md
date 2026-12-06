@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Computador em caracteres com terminal digitando, requisições chegando e respostas voltando" width="100%"/></p>
+<p align="center"><img src="banner.svg" alt="Terminal digitando whoami e respondendo VINICIUS CANDEIA, depois listando projetos e stack" width="100%"/></p>
 
 # Olá, eu sou Vinicius Candeia 👋
 
