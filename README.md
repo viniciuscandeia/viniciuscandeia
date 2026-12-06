@@ -1,34 +1,28 @@
-# Olá, eu sou Vinicius Candeia! 👋
+# Olá, eu sou Vinicius Candeia 👋
 
-<p align="left">
-  Sou um <strong>Desenvolvedor Backend</strong> apaixonado por construir soluções eficientes e escaláveis. Atualmente, faço parte do time da <a href="https://www.zooxsmart.com/" target="_blank"><strong>Zoox Smart Data</strong></a>.
-</p>
+Desenvolvedor Backend na **[Zoox Smart Data](https://www.zooxsmart.com/)**.
+Formado em Ciência da Computação pela [UFPB](https://www.ufpb.br/). Moro em João Pessoa, PB.
 
----
+- 💻 Backend no dia a dia; apps mobile, ferramentas e estudos nas horas vagas
+- 🌐 [viniciuscandeia.com.br](https://viniciuscandeia.com.br)
+- 📫 [LinkedIn](https://www.linkedin.com/in/viniciuscandeia) · [Email](mailto:viniciuscandeia12@gmail.com)
 
-### 🚀 Sobre Mim
+## 🛠 Stack
 
-<div align="left">
-  <img src="https://img.shields.io/badge/🎓-Ciência_da_Computação_na_UFPB-blue?style=flat-square" alt="Cursando Ciência da Computação na UFPB"/>
-  <img src="https://img.shields.io/badge/📌-João_Pessoa,_PB-green?style=flat-square" alt="Localização: João Pessoa, Paraíba"/>
-  <img src="https://img.shields.io/badge/-24_anos-lightgrey?style=flat-square" alt="Idade: 24 anos"/>
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<br />
+## 📌 Projetos em destaque
 
-- 💻 Focado em desenvolvimento Backend e sempre buscando aprender novas tecnologias.
-- 🎓 Estudante de Ciência da Computação na [Universidade Federal da Paraíba (UFPB)](https://www.ufpb.br/).
-- 📍 Moro em João Pessoa, a "porta do sol".
-
----
-
-### 📫 Conecte-se Comigo
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/viniciuscandeia" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:viniciuscandeia12@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  </p>
+- **[dinheiro](https://github.com/viniciuscandeia/dinheiro)**: finanças pessoais offline para iPhone e Android. Núcleo em Rust (UniFFI) com SwiftUI e Jetpack Compose.
+- **[prontuario](https://github.com/viniciuscandeia/prontuario)**: prontuário clínico infantojuvenil com React e Supabase.
+- **[fabrica-de-videos](https://github.com/viniciuscandeia/fabrica-de-videos)**: produção de vídeos por código com Remotion.
+- **[shell-pratica](https://github.com/viniciuscandeia/shell-pratica)**: caderno para aprender o terminal Linux com laboratório Debian em Docker.
+- **[neve](https://github.com/viniciuscandeia/neve)**: neve caindo e acumulando sobre as janelas e o Dock do macOS.
