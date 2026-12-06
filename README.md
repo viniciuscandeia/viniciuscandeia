@@ -1,3 +1,5 @@
+<p align="center"><img src="cobra.svg" alt="Cobra escrevendo VINICIUS" width="100%"/></p>
+
 # Olá, eu sou Vinicius Candeia 👋
 
 Desenvolvedor Backend na **[Zoox Smart Data](https://www.zooxsmart.com/)**.
@@ -21,8 +23,6 @@ Formado em Ciência da Computação pela [UFPB](https://www.ufpb.br/). Moro em J
 
 ## 📌 Projetos em destaque
 
-- **[dinheiro](https://github.com/viniciuscandeia/dinheiro)**: finanças pessoais offline para iPhone e Android. Núcleo em Rust (UniFFI) com SwiftUI e Jetpack Compose.
 - **[prontuario](https://github.com/viniciuscandeia/prontuario)**: prontuário clínico infantojuvenil com React e Supabase.
-- **[fabrica-de-videos](https://github.com/viniciuscandeia/fabrica-de-videos)**: produção de vídeos por código com Remotion.
-- **[shell-pratica](https://github.com/viniciuscandeia/shell-pratica)**: caderno para aprender o terminal Linux com laboratório Debian em Docker.
+- **[API_RecolheAqui](https://github.com/viniciuscandeia/API_RecolheAqui)**: API em Python do projeto RecolheAqui.
 - **[neve](https://github.com/viniciuscandeia/neve)**: neve caindo e acumulando sobre as janelas e o Dock do macOS.
