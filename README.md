@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Banco de dados em caracteres girando, com requisições chegando e respostas voltando" width="100%"/></p>
+<p align="center"><img src="banner.svg" alt="Computador em caracteres com terminal digitando, requisições chegando e respostas voltando" width="100%"/></p>
 
 # Olá, eu sou Vinicius Candeia 👋
 
