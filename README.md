@@ -23,6 +23,5 @@ Formado em Ciência da Computação pela [UFPB](https://www.ufpb.br/). Moro em J
 
 ## 📌 Projetos em destaque
 
-- **[atlas-de-engenharia](https://github.com/viniciuscandeia/atlas-de-engenharia)**: aprenda a planejar a arquitetura de um sistema decidindo de verdade. [Abrir o site](https://viniciuscandeia.com.br/atlas-de-engenharia/).
 - **[prontuario](https://github.com/viniciuscandeia/prontuario)**: prontuário clínico infantojuvenil com React e Supabase.
 - **[neve](https://github.com/viniciuscandeia/neve)**: neve caindo e acumulando sobre as janelas e o Dock do macOS.
